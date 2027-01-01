@@ -1,15 +1,15 @@
 {
   "loadplay": {
-    "version": "8.6",
-    "download_url": "https://github.com/dbdfullop779/Programe-LoadPlay/releases/download/8.6/update.v8.6.zip"
+    "version": "8.7",
+    "download_url": "https://github.com/dbdfullop779/Programe-LoadPlay/releases/download/8.7/update.v8.7.zip"
   },
   "check_update": {
-    "version": "8.6",
-    "download_url": "https://github.com/dbdfullop779/Programe-LoadPlay/releases/download/8.6/update.v8.6.zip"
+    "version": "8.7",
+    "download_url": "https://github.com/dbdfullop779/Programe-LoadPlay/releases/download/8.7/update.v8.7.zip"
   },
   "deploy": {
-    "version": "8.6.6",
-    "download_url": "https://github.com/dbdfullop779/Programe-LoadPlay/releases/download/8.6/_deployment.v8.6.6.zip"
+    "version": "8.7.1",
+    "download_url": "https://github.com/dbdfullop779/Programe-LoadPlay/releases/download/8.7/_deployment.v8.7.1.zip"
   },
   "steam_old": {
     "version": "12/11/26",
